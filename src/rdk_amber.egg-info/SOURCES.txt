@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/rdk_amber/__init__.py
+src/rdk_amber/atom_types.py
+src/rdk_amber/mol2.py
+src/rdk_amber/py.typed
+src/rdk_amber.egg-info/PKG-INFO
+src/rdk_amber.egg-info/SOURCES.txt
+src/rdk_amber.egg-info/dependency_links.txt
+src/rdk_amber.egg-info/requires.txt
+src/rdk_amber.egg-info/top_level.txt
+tests/test_atom_types.py
+tests/test_mol2.py
