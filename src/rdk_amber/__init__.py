@@ -15,7 +15,13 @@ from .atom_types import (
     UnknownAtomTypeError,
     element_from_amber_type,
 )
-from .mol2 import AmberMol2Loader, AmberMol2ParseError, load_amber_mol2
+from .mol2 import (
+    AmberChargeWarning,
+    AmberMol2Loader,
+    AmberMol2ParseError,
+    assign_formal_charges_from_partial,
+    load_amber_mol2,
+)
 
 __version__ = "0.1.0"
 
@@ -25,6 +31,8 @@ __all__ = [
     "UnknownAtomTypeError",
     "AmberMol2Loader",
     "AmberMol2ParseError",
+    "AmberChargeWarning",
+    "assign_formal_charges_from_partial",
     "load_amber_mol2",
     "__version__",
 ]

@@ -4,12 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rdk-amber"
-version = "0.1.0"
+version = "0.1.1"
 description = "Map AMBER/GAFF atom types to elements and load AMBER-style mol2 files into RDKit."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
 authors = [{ name = "Zeke Piskulich", email = "piskulichz@gmail.com" }]
+maintainers = [{ name = "Zeke Piskulich", email = "piskulichz@gmail.com" }]
 keywords = ["rdkit", "amber", "gaff", "mol2", "cheminformatics", "atom types"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -22,7 +23,9 @@ dependencies = ["rdkit"]
 test = ["pytest"]
 
 [project.urls]
-Homepage = "https://github.com/piskulich/rdk-amber"
+Homepage = "https://github.com/piskuliche/rdk-amber"
+Repository = "https://github.com/piskuliche/rdk-amber"
+Issues = "https://github.com/piskuliche/rdk-amber/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
